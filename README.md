@@ -1,71 +1,71 @@
-# codeaashu README
+# AutoCommit VS Code Extension
 
-This is the README for your extension "codeaashu". After writing up a brief description, we recommend including the following sections.
+AutoCommit is a VS Code extension that automates your commit workflow by generating commit messages and PR descriptions for you. Whether you want to speed up repetitive commits or maintain consistency in commit history, AutoCommit makes it effortless.
 
-## Features
+## ✅ Key Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+- **One-Time Setup:** Set your default commit message when you install the extension.
+- **Preset Options:** Choose from 5 built-in professional messages:
+	- Update code changes
+	- Apply latest modifications
+	- Implement recent updates
+	- Adjust structure and improve code clarity
+	- Format code for consistency
+- **Custom Messages:** Prefer your own style? Add your personal default message anytime.
+- **PR Automation for GitHub:** If your repository is connected, AutoCommit can also generate PR titles and descriptions automatically after every commit.
+- **Quick Commands:** Change your commit message or create PRs with a single command from the palette.
 
-For example if there is an image subfolder under your extension project workspace:
+## ✅ Why Use AutoCommit?
 
-\!\[feature X\]\(images/feature-x.png\)
+- **Save Time:** No more typing repetitive messages.
+- **Consistency:** Keep commit history clean and standardized.
+- **Focus on Code:** Let the tool handle the Git chores while you build.
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+## Usage
+
+1. Install AutoCommit from the VS Code Marketplace.
+2. On first use, set your default commit message (or pick from the provided list).
+3. Make code changes and commit—your message is auto-filled.
+4. If your repo is on GitHub, PRs are created/updated automatically after each commit.
+5. Use the command palette to change your commit message or manually trigger PR creation.
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+- Visual Studio Code v1.80.0 or higher
+- Git extension enabled
+- For PR automation: a GitHub remote and permission to create/update PRs
+
+## Future Enhancements
+
+- AI-based commit message suggestions based on code changes.
+- Rich integration with GitHub PR API (no CLI required).
+- Status bar widget for quick toggles and commit status.
 
 ## Extension Settings
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
-
-For example:
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+This extension does not add custom settings yet. All configuration is handled via the command palette and quick pick dialogs.
 
 ## Known Issues
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+- PR automation only works for GitHub repositories.
+- Default PR base branch is set to `main` (customization coming soon).
+- Only the first remote is checked for GitHub connection.
 
 ## Release Notes
 
-Users appreciate release notes as you update your extension.
-
 ### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+- Initial release: commit message automation, PR creation/update for GitHub, user message selection.
 
 ---
 
-## Following extension guidelines
+## Contributing
 
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
+Pull requests and suggestions are welcome! Please open issues for bugs or feature requests.
 
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
+## License
 
-## Working with Markdown
+MIT
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+---
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+**Perfect for developers who want to simplify Git workflows without losing control. Enjoy automated commits and PRs with AutoCommit!**
