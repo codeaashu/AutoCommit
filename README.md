@@ -51,21 +51,5 @@ This extension does not add custom settings yet. All configuration is handled vi
 - Default PR base branch is set to `main` (customization coming soon).
 - Only the first remote is checked for GitHub connection.
 
-## Release Notes
-
-### 1.0.0
-- Initial release: commit message automation, PR creation/update for GitHub, user message selection.
-
----
-
-## Contributing
-
-Pull requests and suggestions are welcome! Please open issues for bugs or feature requests.
-
-## License
-
-MIT
-
----
 
 **Perfect for developers who want to simplify Git workflows without losing control. Enjoy automated commits and PRs with AutoCommit!**
